@@ -1,0 +1,39 @@
+
+> template-nextjs@0.1.0 dev
+> next dev --webpack -p 4000
+
+   ▲ Next.js 16.0.10 (webpack)
+   - Local:         http://localhost:4000
+   - Network:       http://169.254.0.21:4000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 4.6s
+ ○ Compiling / ...
+ GET / 200 in 12.1s (compile: 11.8s, render: 312ms)
+ GET / 200 in 70ms (compile: 10ms, render: 60ms)
+ GET / 200 in 78ms (compile: 7ms, render: 71ms)
+ GET / 200 in 75ms (compile: 5ms, render: 70ms)
+ GET / 200 in 72ms (compile: 5ms, render: 67ms)
+ ⚠ Cross origin request detected from 4000-ix58nc9tgz7w58b2bj2qp.e2b.app to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 797ms (compile: 232ms, render: 565ms)
+ GET / 200 in 156ms (compile: 8ms, render: 147ms)
+ ⚠ Fast Refresh had to perform a full reload when late-nextjs/node_modules/next/dist/client/app-dir/link.js","ids":[]}, late-nextjs/src/components/ui/accordion.tsx","ids":["Accordion","AccordionItem","AccordionTrigger","AccordionContent"]}, late-nextjs/src/components/ui/label.tsx","ids":["Label"]}, late-nextjs/src/components/ui/separator.tsx","ids":["Separator"]} changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 291ms (compile: 5ms, render: 286ms)
+ GET / 200 in 379ms (compile: 11ms, render: 368ms)
+ GET / 200 in 419ms (compile: 8ms, render: 411ms)
+ GET / 200 in 377ms (compile: 8ms, render: 369ms)
+ GET / 200 in 411ms (compile: 5ms, render: 406ms)
+ GET / 200 in 347ms (compile: 7ms, render: 340ms)
+ GET / 200 in 398ms (compile: 21ms, render: 377ms)
+ GET / 200 in 286ms (compile: 6ms, render: 280ms)
+ GET / 200 in 279ms (compile: 7ms, render: 273ms)
+ GET / 200 in 343ms (compile: 8ms, render: 334ms)
+ GET / 200 in 385ms (compile: 6ms, render: 379ms)
+ GET / 200 in 304ms (compile: 6ms, render: 298ms)
+ GET / 200 in 297ms (compile: 6ms, render: 291ms)
